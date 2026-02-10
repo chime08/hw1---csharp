@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("hw1---csharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4eabaa04e113d2af1b08c8062185d5b9d91bfaca")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74afbadd71142842df189f66226fd51646667cb0")]
 [assembly: System.Reflection.AssemblyProductAttribute("hw1---csharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("hw1---csharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
